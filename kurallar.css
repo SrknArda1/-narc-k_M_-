@@ -1,0 +1,10 @@
+:root {
+    --bg-color: #ffffff;
+    --hd-color: #8b1a2b;
+    --acc-color: #8b1a2b;
+    --text-color: #333333;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+}
