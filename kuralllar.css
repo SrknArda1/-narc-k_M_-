@@ -178,8 +178,8 @@ h1, h2, h3 {
 
 .tablo {
     text-align: left;
-    padding: 0px 270px;
     margin-bottom: var(--section-gap);
+    overflow-x: auto;
 }
 
 .tablo th {
@@ -221,3 +221,58 @@ h1, h2, h3 {
 .tablo tr:hover {
     background-color: #fde8ea;   /* üzerine gelince hafif kırmızımsı */
 }
+@media (max-width: 768px) {
+    body {
+        padding: 0 16px 40px 16px;
+    }
+
+    .baslık-bolumu {
+        margin-left: -16px;
+        margin-right: -16px;
+        width: calc(100% + 32px);
+        height: auto;
+        padding: 36px 20px;
+    }
+
+    .baslık-yazısı {
+        font-size: 28px;
+    }
+
+    .cınarcık {
+        font-size: 12px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    h1 { font-size: 20px; }
+    h2 { font-size: 17px; }
+    h3 { font-size: 15px; }
+
+    .info-kartları {
+        max-width: 100%;
+    }
+
+    .daire {
+        width: 60px;
+        height: 60px;
+    }
+
+    .daire i {
+        font-size: 22px;
+    }
+
+    .value {
+        font-size: 20px;
+    }
+
+    #program p {
+        margin-bottom: 24px;
+    }
+
+    :root {
+        --section-gap: 48px;
+    }
+}
+
